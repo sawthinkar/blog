@@ -1,0 +1,4 @@
+<li>
+  <a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a>
+  <time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{% if include.year %}{{ include.post.date | date: '%-d %b %Y' }}{% else %}{{ include.post.date | date: '%-d %b' }}{% endif %}</time>
+</li>

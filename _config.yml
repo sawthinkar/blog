@@ -50,6 +50,10 @@ tea_url: https://www.buymeacoffee.com/sawthinkar
 # You can find your shortname on the Settings page of your Disqus account
 disqus: sawthinkar
 
+# GoatCounter site code, for visit statistics and view counts. This is the first part of
+# https://CODE.goatcounter.com. Leave empty to load nothing and show no counts.
+goatcounter: sawthinkar
+
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
 url: https://sawthinkar.github.io

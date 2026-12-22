@@ -124,24 +124,73 @@ button {
 
 .intro { margin: 0 0 3.5rem; font-size: 1.25rem; line-height: 1.6; }
 
+.lead { margin: 1rem 0 3rem; }
+
 .year {
   margin-bottom: 2.75rem;
   h2 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 400; color: var(--grey); }
-  ul { margin: 0; padding: 0; list-style: none; }
+}
+.post-list {
+  margin: 0; padding: 0; list-style: none;
   li { display: flex; align-items: baseline; justify-content: space-between; gap: 1.25rem; }
   a { min-width: 0; padding: .3rem 0; color: var(--text); text-decoration: none; }
   a:hover { color: var(--accent); text-decoration: underline; }
   time { flex: none; }
 }
 time, .meta { color: var(--grey); font-size: .9375rem; font-variant-numeric: tabular-nums; }
+.meta time { font-size: inherit; }
 
 // Posts and pages
 
 .post-header { margin-bottom: 2.5rem; }
 .meta { margin: .4rem 0 0; }
+// The dot belongs to the item after it, so a hidden view count leaves nothing behind
+.post-header .meta > * + *:not([hidden])::before { content: "·"; margin-right: .3em; }
+
+.toc {
+  margin: 0 0 2.5rem;
+  summary { color: var(--accent); cursor: pointer; padding: .3rem 0; }
+  ul { margin: .25rem 0 0; padding: 0; list-style: none; }
+  a { display: inline-block; padding: .2rem 0; color: var(--text); text-decoration: none; }
+  a:hover { color: var(--accent); text-decoration: underline; }
+  .level-4, .level-5, .level-6 { padding-left: 1.25rem; }
+}
+
 .post-end { margin: 3.5rem 0 0; }
-.comments { margin-top: 1rem; }
-html:not(.js) .show-comments { display: none; }
+.tags a { margin-right: .75rem; }
+.actions { display: flex; align-items: baseline; gap: 1.5rem; margin: 0; }
+.neighbours {
+  display: block; margin: 2.5rem 0 0;
+  p { margin: 0 0 .75rem; }
+  .meta { display: block; margin: 0; }
+}
+.related {
+  margin-top: 2.5rem;
+  h2 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 400; color: var(--grey); }
+}
+.comments { margin-top: 1.5rem; }
+html:not(.js) .show-comments, html:not(.js) .share { display: none; }
+
+// Added by site.js around a Karen word, which browsers would otherwise split in the wrong place
+.karen { display: inline-block; max-width: 100%; }
+
+// Search
+
+.search {
+  margin: 1.5rem 0 1rem;
+  label { display: block; margin-bottom: .4rem; color: var(--grey); font-size: .9375rem; }
+  input {
+    width: 100%; padding: .6rem .75rem;
+    font: inherit; color: inherit; background: transparent;
+    border: 1px solid var(--grey); border-radius: 4px;
+  }
+}
+.results {
+  margin: 1.5rem 0 3rem; padding: 0; list-style: none;
+  li { margin-bottom: 1.75rem; }
+  p { margin: .15rem 0 0; }
+}
+mark { background: none; color: var(--accent); font-weight: 700; }
 
 .prose {
   &.myanmar { line-height: 2.05; }
@@ -173,6 +222,11 @@ html:not(.js) .show-comments { display: none; }
     border: solid var(--line); border-width: 1px 0;
   }
   .highlight { margin: 0; }
+  .code { position: relative; }
+  .copy {
+    position: absolute; top: 1px; right: 0; padding: .5rem 0 .5rem .75rem;
+    background: var(--bg); font-size: .875rem; line-height: 1.4;
+  }
 }
 
 // Code: comments in grey, keywords in the accent colour, nothing else
@@ -182,5 +236,5 @@ html:not(.js) .show-comments { display: none; }
 }
 
 @media print {
-  .site-header nav, .theme-toggle, .site-footer, .comments, .post-end { display: none; }
+  .site-header nav, .theme-toggle, .site-footer, .comments, .post-end, .copy { display: none; }
 }

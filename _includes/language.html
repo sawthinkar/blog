@@ -1,0 +1,12 @@
+{%- comment -%}
+Sets `lang` and `myanmar_script` for the current post or page.
+`lang` in the front matter (en, my, or kjp for Eastern Pwo Karen) always wins. Without it,
+a text mostly in Myanmar script is recognised by counting asats, which most closed
+syllables have, and is labelled "Myanmar script, language not stated".
+{%- endcomment -%}
+{%- assign asats = content | strip_html | split: '်' | size -%}
+{%- assign asats_needed = content | strip_html | size | divided_by: 25 -%}
+{%- assign lang = page.lang -%}
+{%- assign myanmar_script = false -%}
+{%- if lang == nil and asats > asats_needed -%}{%- assign lang = 'und-Mymr' -%}{%- endif -%}
+{%- if lang and lang != 'en' -%}{%- assign myanmar_script = true -%}{%- endif -%}

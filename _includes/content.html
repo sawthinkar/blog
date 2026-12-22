@@ -1,13 +1,4 @@
-{%- comment -%}
-Prints a post or page. Images load only when the reader gets near them.
-If the text is mostly in Myanmar script it gets taller lines. Most closed syllables have
-an asat, so counting them tells such a text from an English one with a few Burmese words.
-`lang` in the front matter (en, my, or a Karen code such as pwo) always wins.
-{%- endcomment -%}
-{%- assign asats = content | strip_html | split: '်' | size -%}
-{%- assign letters = content | strip_html | size | divided_by: 25 -%}
-{%- assign lang = page.lang -%}
-{%- if lang == nil and asats > letters -%}{%- assign lang = 'und-Mymr' -%}{%- endif -%}
-<div class="prose{% if lang and lang != 'en' %} myanmar{% endif %}"{% if lang %} lang="{{ lang }}"{% endif %}>
-{{ content | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
+{%- comment -%} Prints a post or page. Images load only when the reader gets near them. {%- endcomment -%}
+<div class="prose{% if myanmar_script %} myanmar{% endif %}"{% if lang %} lang="{{ lang }}"{% endif %}>
+{{ include.html | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
 </div>

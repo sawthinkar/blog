@@ -1,0 +1,26 @@
+{%- comment -%} Up to three posts that share tags with this one: most shared tags first, then newest. {%- endcomment -%}
+{%- if page.tags.size > 0 -%}
+  {%- assign found = 0 -%}
+  {%- capture related -%}
+  {%- for wanted in (1..page.tags.size) reversed -%}
+    {%- for post in site.posts -%}
+      {%- if found == 3 -%}{%- break -%}{%- endif -%}
+      {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
+      {%- assign shared = 0 -%}
+      {%- for tag in post.tags -%}
+        {%- if page.tags contains tag -%}{%- assign shared = shared | plus: 1 -%}{%- endif -%}
+      {%- endfor -%}
+      {%- if shared == wanted -%}
+        {%- assign found = found | plus: 1 -%}
+        {% include post-line.html post=post year=true %}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- endcapture -%}
+  {%- if found > 0 %}
+<section class="related">
+  <h2>Related posts</h2>
+  <ul class="post-list">{{ related }}</ul>
+</section>
+  {%- endif -%}
+{%- endif -%}
