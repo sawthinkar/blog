@@ -1,6 +1,9 @@
 ---
 layout: post
 title: The Future (လ်ုခါင့်လ်ုယာ့)
+lang: en
+tags: [technology, economics]
+description: "Notes and links on small nuclear reactors, reusable rockets and how money moves across borders."
 ---
 
 *[September 25, 2022] ထိက်တင်ဓံင့်, ဖၠုံထီ့ခါန်ႋ*  

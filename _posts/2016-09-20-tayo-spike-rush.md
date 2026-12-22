@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Tayo's Spike Rush 
+lang: my
+tags: [education, technology]
+description: "An eleven-year-old who made a game, and a summer at Make School in California."
 ---
 
 *[September 20, 2016] Fremont, CA, US*  
@@ -8,7 +11,7 @@ title: Tayo's Spike Rush
 >"ဒီကောင်လေးရဲ့နာမည်က တာယို ပါ။ သူအသက် ဆယ့်တစ်နှစ်ရှိပါပြီ။ ကျနော်ကို သူမကြာသေးခင် လုပ်ထားတဲ့ Spike Rush လို့ခေါ်တဲ့ ဂိမ်းပြပါတယ်။ ကျနော် ပထမဆုံး ကွန်ပျူ တာကို သူ့လိုအရွယ်မှာ စရပြီး ဂိမ်းတွေရေးပါတယ်။ ခက်ခဲနက်နဲပြီးအဆင့်မြင့်ရှုပ်ထွေးတဲ့ ဂိမ်းတွေကို ရိုးရှင်းတဲ့ ဂိမ်းတွေ ရေးပြီးစတင်ခြင်းကအဓိကအချက်လို့ ကျနော်အမြဲ ထင်ခဲ့ပါတယ်။ ကျနော့်ပထမဆုံး ဂိမ်းက တာယိုဂိမ်းထက် အများကြီးရိုးရှင်းပါတယ်။ ဒါပေမဲ့ ဘယ်အဆင့်ဘယ်အခြေနေမှာ ဖြစ်ဖြစ် ကိုယ်ကိုယ်တိုင် လုပ်ထားတဲ့ ဂိမ်းကိုကစားရတဲ့ ခံစားချက်က ဘာနဲ့လဲလို့မရပါဘူး။
 Spike Rush ဂိမ်းက iOS App Store မှာရှိပါတယ်။ တာယိုနောက်ထပ်ပါရေးမလဲဆိုတာ ကျနော်သိချင်နေပါပြီ။" - မာခ့်ဇူကာဘတ်  
 
-[<img src="{{ site.baseurl }}/images/zuckerberg-spike-rush-tayo.png" alt="Mark Zuckerberg praises Tayo's App, Spike Rush" style="width: 400px;"/>](https://www.facebook.com/zuck/posts/pfbid023UeogHdypdNFncpq1e4joUNVKkCbmxfENg6G9brt1om9npVka6qLig8dhmFpLL4Nl)  
+[<img src="{{ site.baseurl }}/images/zuckerberg-spike-rush-tayo-small.jpg" alt="Mark Zuckerberg praises Tayo's App, Spike Rush" style="width: 400px;"/>](https://www.facebook.com/zuck/posts/pfbid023UeogHdypdNFncpq1e4joUNVKkCbmxfENg6G9brt1om9npVka6qLig8dhmFpLL4Nl)  
 
 တာယိုရဲ့ဂိမ်းကို ဒီကနေသွင်းပြီး ကစားကြည့်လို့ရပါတယ်။ https://itunes.apple.com/us/app/spike-rush/id1139011219  
 
@@ -30,7 +33,7 @@ Spike Rush ဂိမ်းက iOS App Store မှာရှိပါတယ်။
 
 တစ်ရက်ဟောပြောပွဲတစ်ခုမှာ ကျနော်ဘေးနားကို ကောင်လေးတစ်ယောက်လာထိုင်တယ်။ အသက်မေးကြည့်တစ်ဆယ့်သုံးနှစ်တဲ့။ အစ်ကိုတွေအစ်မတွေနဲ့လာတာလား မေးကြည့်တော့တစ်ယောက်တည်းတဲ့။ အစက နောက်သူငယ်ချင်းနှစ်ယောက်နဲ့လာမလို့တဲ့။ သူတို့ကိုသူတို့မိဘတွေက ဥရောပဘက်နွေရာသီ ဘောလုံးသင်တန်းစခန်းပို့လိုက်လို့တဲ့။ သူ့ကိုတော့သူ့မိဘတွေက ဒီကိုဘဲ လာတက်စေချင်တာတဲ့။ ကျနော် ကစစတော့ဒီချာတိတ်ဆိုတဲ့အတွေးကဝင်သေးတယ်။ ပြီးတော့မှ ကျနော်နဲ့တူတူဘဲတက်နေတာ။ အားလုံးကလည်းသူကို လူကြီးတစ်ယောက်လိုဘဲဆက်ဆံတယ်။ သူကိုယ်သူလည်းလူကြီးတစ်ယောက်လိုဘဲနေတယ်။ အဲဒါတွေကလည်း စကားပြောတယ်။ ကျနော်အသိုင်းအဝိုင်းမှာ ကလေးတစ်ယောက်လူရာသွင်းခံရဘို့ကာရှားပါတယ်။ လူကြီးစကားပြောနေတယ်ဝင်မပြောနဲ့။ သွားသွားဝေးဝေးသွားနေ။ ဒီနားမှာလာမရှုပ်နဲ့။ ကျနော်တို့ကြားနေကြ စကားတွေပါ။  
 
-[<img src="{{ site.baseurl }}/images/joanna-hoffman-make-school.png" alt="Jeremy with his mother, Joanna Hoffman at Make School.png" style="width: 400px;"/>](https://www.youtube.com/watch?v=LEXY6HSfgLQ)  
+[<img src="{{ site.baseurl }}/images/joanna-hoffman-make-school-small.jpg" alt="Jeremy with his mother, Joanna Hoffman at Make School.png" style="width: 400px;"/>](https://www.youtube.com/watch?v=LEXY6HSfgLQ)  
 
 သောကြာနေ့ညနေတိုင်း ကျောင်းမှာနေပြီး နောက်ကျမှ ပြန်ပြီးဂိမ်းတွေဆော့လို့ရပါတယ်။ ကျောင်းထောင်ထားတဲ့ အစ်ကိုကြီးနှစ်ယောက်စလုံးလည်းဝင်ဆော့ကြပါတယ်။ နှစ်ယောက်ထဲကတစ်ယောက်ရဲ့အမေက စတီဗ်ဂျော့ရဲ့အားထားရတဲ့လူယုံတစ်ယောက်ဖြစ်ခဲ့ပါတယ်။ အရင်နှစ်တွေမှာတော့ ကျောင်းကိုလာပြီး အတွေအကြုံတွေကိုပြန်ပြောပြတာတွေရှိခဲ့ပါတယ်။ ဒီနွေရာသီသင်တန်းမှာ ပထမဆုံးသော် Virtual Reality ဂိမ်းရေးတဲ့ သင်တန်းရှိတော့သူတို့ထွင်ထားတဲ့ ဂိမ်းတွေ Steam Store မရောက်ခင်တော်တော်ဆော့ခွင်ရလိုက်ပါတယ်။  
 

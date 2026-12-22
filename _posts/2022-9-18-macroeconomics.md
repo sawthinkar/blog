@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Economics 
+lang: my
+tags: [economics, politics]
+description: "Notes in Burmese and English on grand strategy, institutions, trade, and the Myanmar economy and kyat."
 ---
 
 *[September 18, 2022] ထိက်တင်ဓံင့်၊ ဖၠုံထီ့ခါန်ႋ*  

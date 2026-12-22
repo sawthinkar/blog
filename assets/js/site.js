@@ -80,6 +80,11 @@
     pre.parentNode.appendChild(button);
   });
 
+  // Code and tables that scroll sideways can also be scrolled with the keyboard.
+  document.querySelectorAll('.prose pre, .prose table').forEach(function (box) {
+    if (box.scrollWidth > box.clientWidth) box.tabIndex = 0;
+  });
+
   // View count from GoatCounter. It stays hidden unless a real number comes back.
   // The path must be the one count.js records, which it takes from the canonical link.
   var views = document.querySelector('.views');

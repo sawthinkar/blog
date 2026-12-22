@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Tutorial Blog Testing in Markdown
+lang: en
+tags: [blogging]
+description: "A test of code, formulas and images in Markdown."
 ---
 
 *[20:40 Apr 24, 2020] Hpa-an*  
@@ -21,7 +24,7 @@ print s
 
 ![test](/blog/images/1.png)
 
- <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+ <img alt="Quadratic formula" src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
  
 အခုမြင်ရတဲ့ အပေါ်က equation ကတော့။ 
 

@@ -1,6 +1,9 @@
 ---
 layout: post
 title: You're up and running! ✓
+lang: en
+tags: [blogging]
+description: "The example post that came with the Jekyll Now template."
 ---
 
 **This post is written by Barry Clark as an example post for jekyll-now.**

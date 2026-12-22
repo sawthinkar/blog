@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Vote, Election, Democracy... 
+lang: my
+tags: [politics, elections]
+description: "Thoughts after the 2020 election on why people vote and how campaigns are run."
 ---
 
 *[23:57 November 9, 2020] Azin, Kyeikdon*  
