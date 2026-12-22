@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Reimagining Talent Development in Myanmar 
+lang: en
+tags: [education, startups]
+description: "Notes from a YOMA workshop on talent development in Myanmar."
 ---
 
 *[May 13, 2019] Yangon*  

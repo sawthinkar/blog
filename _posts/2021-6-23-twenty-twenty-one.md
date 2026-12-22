@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Twenty Twenty One
+lang: en
+tags: [life]
+description: "A few days in Yangon in June 2021, and a favourite poem."
 ---
 
 *[June 23, 2021] Yangon*  

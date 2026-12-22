@@ -1,0 +1,9 @@
+{% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+{% for year in years %}
+<section class="year">
+  <h2>{{ year.name }}</h2>
+  <ul class="post-list">
+    {% for post in year.items %}{% include post-line.html post=post %}{% endfor %}
+  </ul>
+</section>
+{% endfor %}

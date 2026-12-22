@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Setting up the blog 🎉
+lang: en
+tags: [blogging]
+description: "How this blog was set up with GitHub Pages and Jekyll."
 ---
 
 *[Dec 28, 2018] Yangon*  
@@ -62,4 +65,4 @@ note: make sure you don't have any folder with the name **something** under form
 
 <!-- ![_config.yml]({{ site.baseurl }}/images/config.png) -->
 Just a photo taken at Yathae Pyan Cave, Hpa-An, Karen State of Myanmar:  
-![alt text](https://s3-ap-southeast-1.amazonaws.com/cdn.sawthinkar/YathaePyanCave.jpg "Yathae Pyan Cave")
+![Yathae Pyan Cave, Hpa-An](https://s3-ap-southeast-1.amazonaws.com/cdn.sawthinkar/YathaePyanCave.jpg "Yathae Pyan Cave")

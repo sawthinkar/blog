@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Travel + Technology 2019 
+lang: en
+tags: [technology, travel, startups]
+description: "What I learned about hotel software and travel companies in Myanmar."
 ---
 
 *[13:57 March 11, 2019] Yangon*  

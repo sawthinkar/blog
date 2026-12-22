@@ -2,6 +2,9 @@
 layout: post
 published-on: 1 January 2000
 title: 4 Years Ago Today
+lang: en
+tags: [life, startups]
+description: "Four years after leaving college in the US to start a startup journey in Myanmar."
 ---
 *[09:46 November 25, 2020] Hpa-An*  
 

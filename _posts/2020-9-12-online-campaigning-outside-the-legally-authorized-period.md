@@ -1,6 +1,9 @@
 ---
 layout: post
 title: အွန်လိုင်းမဲဆွယ်လှုပ်ရှားမှု (Online Campaigning)
+lang: my
+tags: [politics, elections]
+description: "Questions about the rules for online campaigning before the 2020 election."
 ---
 
 *[17:55 September 12, 2020] Hpa-An*  

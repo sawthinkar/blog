@@ -1,0 +1,15 @@
+---
+layout: default
+title: Search
+permalink: /search/
+---
+<h1>Search</h1>
+<form class="search" role="search" action="{{ '/search/' | relative_url }}">
+  <label for="q">Search titles, tags and text</label>
+  <input id="q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false">
+</form>
+<p class="meta" id="search-status" role="status"></p>
+<ul id="search-results" class="results"></ul>
+<noscript><p>Search needs JavaScript. You can still <a href="{{ '/archive/' | relative_url }}">see every post</a>.</p></noscript>
+<p class="lead">Or browse the <a href="{{ '/archive/' | relative_url }}">archive</a> and <a href="{{ '/tags/' | relative_url }}">tags</a>.</p>
+<script src="{{ '/assets/js/search.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-index="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

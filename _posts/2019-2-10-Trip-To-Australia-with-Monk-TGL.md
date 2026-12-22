@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Australia Trip 2019
+lang: en
+tags: [travel, karen]
+description: "First notes from a trip to Australia with Monk TGL and the Karen community in Melbourne."
 ---
 *[13:57 March 11, 2019] Yangon*  
 Monk TGL, Melbourne, Sydney, Gold Coast, Coffs Harbour 

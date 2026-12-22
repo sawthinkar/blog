@@ -12,4 +12,10 @@ Write til you drop.
 
 ### Contact me
 
-[myfullname@domain.com](mailto:sawthinkarnayhtoo@gmail.com)
+[{{ site.email }}](mailto:{{ site.email }})
+
+### Elsewhere
+
+{% for link in site.social %}
+- [{{ link.name }}]({{ link.url }})
+{%- endfor %}

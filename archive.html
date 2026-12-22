@@ -1,0 +1,8 @@
+---
+layout: default
+title: Archive
+permalink: /archive/
+---
+<h1>Archive</h1>
+<p class="lead">{{ site.posts.size }} posts since {{ site.posts.last.date | date: '%Y' }}. You can also <a href="{{ '/tags/' | relative_url }}">browse by tag</a> or <a href="{{ '/search/' | relative_url }}">search</a>.</p>
+{% include posts-by-year.html %}

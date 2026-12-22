@@ -1,6 +1,9 @@
 ---
 layout: post
 title: အမှတ်မရှိ၊ လမ်းမရှိ၊ ကီလီဗောတံတား 
+lang: my
+tags: [life, society]
+description: "Thoughts on homelessness in San Francisco and Mandalay, prompted by a book."
 ---
 
 *[10:03 August 28, 2020] Yangon*  

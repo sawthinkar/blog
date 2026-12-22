@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Adding social account icons in the footer 🚿
+lang: en
+tags: [blogging]
+description: "How to add more social icons to a Jekyll Now blog."
 ---
 
 *[08:41 Dec 29, 2018] Yangon*  

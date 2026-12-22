@@ -1,6 +1,9 @@
 ---
 layout: post
 title: Dullabha Bhikkhu
+lang: en
+tags: [buddhism, life]
+description: "One month as a Dullabha Bhikkhu in Kawkareik, Hpa-An and Mt. Mulayit."
 ---
 
 *[May 9, 2019] Yangon*  

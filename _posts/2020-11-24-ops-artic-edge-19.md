@@ -1,6 +1,9 @@
 ---
 layout: post
 title: "Operation Artic Edge 2019"
+lang: en
+tags: [life]
+description: "A short tribute to a comrade, one year on."
 ---
 
 *[21:34 November 24, 2020] Hpa-An*  

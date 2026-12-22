@@ -1,0 +1,11 @@
+{%- comment -%}
+Burmese and Karen do not put spaces between words, so counting words does not work there.
+Estimate those by characters instead (about 900 a minute), and other texts by words (200).
+{%- endcomment -%}
+{%- if myanmar_script -%}
+  {%- assign minutes = content | strip_html | strip_newlines | size | divided_by: 900.0 | ceil -%}
+{%- else -%}
+  {%- assign minutes = content | strip_html | number_of_words | divided_by: 200.0 | ceil -%}
+{%- endif -%}
+{%- if minutes < 1 -%}{%- assign minutes = 1 -%}{%- endif -%}
+<span>{{ minutes }} min read</span>

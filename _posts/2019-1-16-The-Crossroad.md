@@ -1,6 +1,9 @@
 ---
 layout: post
 title: The Crossroad 🚏
+lang: en
+tags: [life, startups]
+description: "Meeting the CEO and CTO of a local startup, and doubts about what to do next."
 ---
  
 *[17:36 Jan 16, 2019] Yangon*  

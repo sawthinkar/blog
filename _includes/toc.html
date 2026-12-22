@@ -1,0 +1,52 @@
+{%- comment -%}
+For a long post with several headings: prints a contents list, and sets `body` to the text
+with an id on every heading (headings typed as plain HTML have none). For any other post,
+prints nothing and leaves `body` as it is.
+{%- endcomment -%}
+{%- assign body = content -%}
+{%- assign length = content | strip_html | size -%}
+{%- assign parts = content | split: '<h' -%}
+{%- assign headings = 0 -%}
+{%- for part in parts offset: 1 -%}
+  {%- assign level = part | slice: 0 -%}
+  {%- if '23456' contains level -%}{%- assign headings = headings | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- if length > 4000 and headings >= 4 -%}
+  {%- capture list -%}
+  {%- for part in parts offset: 1 -%}
+    {%- assign level = part | slice: 0 -%}
+    {%- if '23456' contains level -%}
+      {%- assign tag = part | split: '>' | first -%}
+      {%- if tag contains 'id="' -%}
+        {%- assign id = tag | split: 'id="' | last | split: '"' | first -%}
+      {%- else -%}
+        {%- assign id = forloop.index | prepend: 'section-' -%}
+      {%- endif -%}
+      {%- assign text = part | split: '</h' | first | prepend: '<h' | strip_html | strip -%}
+      {%- if text != '' %}
+      <li class="level-{{ level }}"><a href="#{{ id }}">{{ text }}</a></li>
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- endcapture -%}
+  {%- capture body -%}
+  {%- for part in parts -%}
+    {%- if forloop.first -%}{{ part }}{%- else -%}
+      {%- assign level = part | slice: 0 -%}
+      {%- assign after = part | slice: 1 -%}
+      {%- if '23456' contains level and after == '>' -%}
+        {%- assign open = level | append: '>' -%}
+        {%- capture with_id -%}{{ level }} id="section-{{ forloop.index0 }}">{%- endcapture -%}
+<h{{ part | replace_first: open, with_id }}
+      {%- else -%}
+<h{{ part }}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- endcapture -%}
+<details class="toc">
+  <summary>Contents</summary>
+  <ul>{{ list }}
+  </ul>
+</details>
+{%- endif -%}

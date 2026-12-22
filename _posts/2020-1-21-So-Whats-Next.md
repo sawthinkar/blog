@@ -1,6 +1,9 @@
 ---
 layout: post
 title: So What's Next, 2020
+lang: en
+tags: [life, startups]
+description: "What kept me going in 2020, and ideas for posts about building a financial institution in Myanmar."
 ---
 
 *[Feb 16, 2020] Hpa-an*  

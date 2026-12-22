@@ -1,0 +1,4 @@
+{%- comment -%} Prints a post or page. Images load only when the reader gets near them. {%- endcomment -%}
+<div class="prose{% if myanmar_script %} myanmar{% endif %}"{% if lang %} lang="{{ lang }}"{% endif %}>
+{{ include.html | replace: '<img ', '<img loading="lazy" decoding="async" ' }}
+</div>
