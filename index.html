@@ -1,18 +1,20 @@
 ---
 layout: default
 ---
+<h1 class="visually-hidden">{{ site.name }}</h1>
+<p class="intro">{{ site.description }}</p>
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
-
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
-
-      <div class="entry">
-        {{ post.excerpt }}
-      </div>
-
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-</div>
+{% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+{% for year in years %}
+<section class="year">
+  <h2>{{ year.name }}</h2>
+  <ul>
+    {% for post in year.items %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%-d %b' }}</time>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

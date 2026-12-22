@@ -1,0 +1,7 @@
+{% if site.disqus %}
+<section class="comments" aria-label="Comments">
+  <button class="show-comments" type="button" data-disqus="{{ site.disqus }}">Show comments</button>
+  <div id="disqus_thread"></div>
+  <noscript><p class="meta">Comments need JavaScript.</p></noscript>
+</section>
+{% endif %}
