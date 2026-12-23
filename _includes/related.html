@@ -1,9 +1,10 @@
 {%- comment -%} Up to three posts that share tags with this one: most shared tags first, then newest. {%- endcomment -%}
 {%- if page.tags.size > 0 -%}
   {%- assign found = 0 -%}
+  {%- assign candidates = site.posts | where_exp: 'post', 'post.hidden != true' -%}
   {%- capture related -%}
   {%- for wanted in (1..page.tags.size) reversed -%}
-    {%- for post in site.posts -%}
+    {%- for post in candidates -%}
       {%- if found == 3 -%}{%- break -%}{%- endif -%}
       {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
       {%- assign shared = 0 -%}

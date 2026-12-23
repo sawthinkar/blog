@@ -3,7 +3,7 @@ layout: default
 title: Tags
 permalink: /tags/
 ---
-{%- capture names -%}{%- for tag in site.tags -%}{{ tag[0] }}{%- unless forloop.last -%}|{%- endunless -%}{%- endfor -%}{%- endcapture -%}
+{%- capture names -%}{%- for tag in site.tags -%}{%- assign shown = tag[1] | where_exp: 'post', 'post.hidden != true' -%}{%- if shown.size > 0 -%}{{ tag[0] }}|{%- endif -%}{%- endfor -%}{%- endcapture -%}
 {%- assign names = names | split: '|' | sort_natural %}
 <h1>Tags</h1>
 {% if names.size == 0 %}
@@ -14,7 +14,7 @@ permalink: /tags/
 <section class="year">
   <h2 id="{{ name | downcase | replace: ' ', '-' }}">{{ name }}</h2>
   <ul class="post-list">
-    {% for post in site.tags[name] %}{% include post-line.html post=post year=true %}{% endfor %}
+    {% assign shown = site.tags[name] | where_exp: 'post', 'post.hidden != true' %}{% for post in shown %}{% include post-line.html post=post year=true %}{% endfor %}
   </ul>
 </section>
 {% endfor %}

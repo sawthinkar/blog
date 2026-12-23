@@ -3,6 +3,7 @@ layout: default
 title: Archive
 permalink: /archive/
 ---
+{%- assign posts = site.posts | where_exp: 'post', 'post.hidden != true' -%}
 <h1>Archive</h1>
-<p class="lead">{{ site.posts.size }} posts since {{ site.posts.last.date | date: '%Y' }}. You can also <a href="{{ '/tags/' | relative_url }}">browse by tag</a> or <a href="{{ '/search/' | relative_url }}">search</a>.</p>
+<p class="lead">{{ posts.size }} posts since {{ posts.last.date | date: '%Y' }}. You can also <a href="{{ '/tags/' | relative_url }}">browse by tag</a> or <a href="{{ '/search/' | relative_url }}">search</a>.</p>
 {% include posts-by-year.html %}

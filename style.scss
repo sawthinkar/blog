@@ -202,8 +202,19 @@ mark { background: none; color: var(--accent); font-weight: 700; }
   a { overflow-wrap: anywhere; }
 
   img, video { max-width: 100%; }
+  // Each picture sits on its own line, in the middle, with a thin edge so white covers stand out
+  img {
+    display: block; margin: .9em auto; border-radius: 4px;
+    box-shadow: 0 0 0 1px var(--line);
+  }
+  img + br { display: none; }
+  p:has(> img + br) { text-align: center; } // a caption written under a picture
+  // Undo the list indent, so pictures in lists line up with the others
+  li img { position: relative; left: -.7em; }
+  li li img { left: -1.4em; }
   img:not([height]) { height: auto; }
-  img[height] { object-fit: contain; object-position: left; }
+  // Images with a set height keep it. One too wide for a phone loses its edges instead of shrinking.
+  img[height] { object-fit: cover; }
   iframe { max-width: 100%; border: 0; }
 
   blockquote {

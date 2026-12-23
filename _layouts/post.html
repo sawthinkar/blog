@@ -25,10 +25,16 @@ layout: default
     <button class="share" type="button">Share</button>
     {% if site.tea_url %}<a href="{{ site.tea_url }}">Buy me a tea</a>{% endif %}
   </p>
-  {% if page.previous or page.next %}
+  {% comment %} Step over hidden posts {% endcomment %}
+  {% assign previous = page.previous %}{% assign next = page.next %}
+  {% for i in (1..5) %}
+    {% if previous.hidden %}{% assign previous = previous.previous %}{% endif %}
+    {% if next.hidden %}{% assign next = next.next %}{% endif %}
+  {% endfor %}
+  {% if previous or next %}
   <nav class="neighbours" aria-label="Previous and next posts">
-    {% if page.previous %}<p><span class="meta">Previous</span> <a rel="prev" href="{{ page.previous.url | relative_url }}">{{ page.previous.title }}</a></p>{% endif %}
-    {% if page.next %}<p><span class="meta">Next</span> <a rel="next" href="{{ page.next.url | relative_url }}">{{ page.next.title }}</a></p>{% endif %}
+    {% if previous %}<p><span class="meta">Previous</span> <a rel="prev" href="{{ previous.url | relative_url }}">{{ previous.title }}</a></p>{% endif %}
+    {% if next %}<p><span class="meta">Next</span> <a rel="next" href="{{ next.url | relative_url }}">{{ next.title }}</a></p>{% endif %}
   </nav>
   {% endif %}
   {% include related.html %}

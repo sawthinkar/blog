@@ -1,4 +1,4 @@
-{% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+{% assign years = site.posts | where_exp: 'post', 'post.hidden != true' | group_by_exp: 'post', "post.date | date: '%Y'" %}
 {% for year in years %}
 <section class="year">
   <h2>{{ year.name }}</h2>
