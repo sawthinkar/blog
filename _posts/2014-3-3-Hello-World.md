@@ -2,6 +2,8 @@
 layout: post
 title: You're up and running! ✓
 lang: en
+hidden: true
+sitemap: false
 tags: [blogging]
 description: "The example post that came with the Jekyll Now template."
 ---

@@ -2,6 +2,8 @@
 layout: post
 title: Tutorial Blog Testing in Markdown
 lang: en
+hidden: true
+sitemap: false
 tags: [blogging]
 description: "A test of code, formulas and images in Markdown."
 ---

@@ -36,7 +36,8 @@ A post with a date in the future stays hidden until the site is built after that
 | `tags` | Used by the tags page, related posts and search. Reuse [existing tags](https://sawthinkar.github.io/blog/tags/). |
 | `description` | Optional. Without it, the first paragraph is used. |
 | `updated` | Optional, such as `updated: 2027-02-01`. Shows "Updated 1 February 2027". |
-| `published` | Optional. `published: false` hides a post. |
+| `hidden` | Optional. `hidden: true` takes a post out of the lists, tags and search. Its address still opens. Add `sitemap: false` too, so search engines are not told about it. |
+| `published` | Optional. `published: false` removes a post from the blog, and its address stops working. |
 
 **Drafts:** save a file in [`_drafts`](_drafts) without a date in its name. It is not published on the
 blog, but anyone can read it on GitHub because this repository is public. To publish it, move it to

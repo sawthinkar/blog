@@ -203,7 +203,8 @@ mark { background: none; color: var(--accent); font-weight: 700; }
 
   img, video { max-width: 100%; }
   img:not([height]) { height: auto; }
-  img[height] { object-fit: contain; object-position: left; }
+  // Images with a set height keep it. One too wide for a phone loses its edges instead of shrinking.
+  img[height] { object-fit: cover; }
   iframe { max-width: 100%; border: 0; }
 
   blockquote {

@@ -15,6 +15,7 @@
     })(document.documentElement);
   </script>
   {% seo %}
+  {% if page.hidden %}<meta name="robots" content="noindex">{% endif %}
   <link rel="icon" type="image/png" href="{{ '/images/လါင့်ခွဲါက္ၜင်.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% feed_meta %}
